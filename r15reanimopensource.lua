@@ -91,8 +91,8 @@ local CONFIG = {
     SwimIdle = "rbxassetid://73260901130101"
   },
 
-  -- Set G: snake
-  SetG = {
+    -- Set G: snake
+    SetG = {
     Name = "snake",
     Idle = "rbxassetid://115009480509710",
     Walk = "rbxassetid://95581507965958",
@@ -102,7 +102,19 @@ local CONFIG = {
     Climb = "rbxassetid://135342578729445",
     Swim = "rbxassetid://117091306545263",
     SwimIdle = "rbxassetid://78617336302852"
-  }
+    },
+    -- Set H: car
+    SetH = {
+    Name = "car",
+    Idle = "rbxassetid://80915217384825",
+    Walk = "rbxassetid://122623182520194",
+    Run = "rbxassetid://81210193442816",
+    Jump = "rbxassetid://120958118459065",
+    Fall = "rbxassetid://04302533902177",
+    Climb = "rbxassetid://95125178021486",
+    Swim = "rbxassetid://106850128640765",
+    SwimIdle = "rbxassetid://119643470710590"
+ } 
 }
 
 -- cleanup last execution
@@ -145,7 +157,8 @@ local animationSets = {
     CONFIG.SetD,
     CONFIG.SetE,
     CONFIG.SetF,
-    CONFIG.SetG
+    CONFIG.SetG,
+    CONFIG.SetH
 }
 
 -- connection management
@@ -879,4 +892,6 @@ print("[Animation Control] Set C: spider creature")
 print("[Animation Control] Set D: still life")
 print("[Animation Control] Set E: hand")
 print("[Animation Control] Set F: vr")
+print("[Animation Control] Set G: snake")
+print("[Animation Control] Set H: car")
 print("[Animation Control] Set G: snake")
